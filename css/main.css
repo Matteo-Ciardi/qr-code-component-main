@@ -11,8 +11,9 @@ body {
     background-color: hsl(212, 45%, 89%);
 }
 
-h1 {
+span {
     font-size: 22px;
+    font-weight: 700;
     line-height: 120%;
     color: hsl(218, 44%, 22%);
 }
@@ -43,7 +44,7 @@ p {
     margin-bottom: 28px;
 }
 
-#qr-img {
+.qr-img {
     width: 100%;
     border-radius: 20px;
 }
