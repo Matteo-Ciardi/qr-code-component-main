@@ -1,0 +1,75 @@
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Generics */
+body {
+    font-family: "Outfit", sans-serif;
+    background-color: hsl(212, 45%, 89%);
+}
+
+h1 {
+    font-size: 22px;
+    line-height: 120%;
+    color: hsl(218, 44%, 22%);
+}
+
+p {
+    font-size: 15px;
+    line-height: 140%;
+    color: hsl(216, 15%, 48%);
+}
+
+/* Utils */
+.container {
+    width: 320px;
+    height: 499px;
+    margin: 230px auto;
+}
+
+/* Card */
+.card {
+    padding: 16px 16px 40px 16px;
+    border-radius: 20px;
+    background-color: hsl(0, 0%, 100%);
+}
+
+.img-box {
+    height: 288px;
+    width: 288px;
+    margin-bottom: 28px;
+}
+
+#qr-img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* Card text */
+.card-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 288px;
+    height: 131px;
+    text-align: center;
+}
+
+#title {
+    width: 256px;
+    margin-bottom: 16px;
+}
+
+#subtitle {
+    width: 256px;
+}
+
+/* Attribution */
+.attribution {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 5px;
+}
